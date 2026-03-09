@@ -23,3 +23,9 @@ dependencies:
 
 dev_dependencies:
   test: ^1.21.0
+
+
+dependency_overrides:
+  riverpod:
+    path: ../riverpod
+

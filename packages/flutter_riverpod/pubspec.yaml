@@ -36,3 +36,8 @@ dev_dependencies:
 
 bound_to:
   - riverpod
+
+dependency_overrides:
+  riverpod:
+    path: ../riverpod
+

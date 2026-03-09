@@ -18,3 +18,8 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   sqflite_common_ffi: ^2.3.4+4
+
+dependency_overrides:
+  riverpod:
+    path: ../riverpod
+

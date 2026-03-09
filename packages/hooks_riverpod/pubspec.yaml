@@ -39,3 +39,8 @@ dev_dependencies:
 bound_to:
   - riverpod
   - flutter_riverpod
+
+dependency_overrides:
+  riverpod:
+    path: ../riverpod
+

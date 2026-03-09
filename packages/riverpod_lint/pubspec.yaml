@@ -36,5 +36,8 @@ dev_dependencies:
   test: ^1.21.1
   watcher: ^1.0.1
 
-
-
+dependency_overrides:
+  riverpod_analyzer_utils:
+    path: ../riverpod_analyzer_utils
+  riverpod:
+    path: ../riverpod

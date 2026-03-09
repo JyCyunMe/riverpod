@@ -27,8 +27,10 @@ dependencies:
   meta: ^1.15.0
   mockito: ^5.4.4
   path: ^1.8.0
-  riverpod_analyzer_utils: 1.0.0-dev.9
-  riverpod_annotation: 4.0.2
+  riverpod_analyzer_utils: #1.0.0-dev.9
+    path: ../riverpod_analyzer_utils
+  riverpod_annotation: #4.0.2
+    path: ../riverpod_annotation  
   source_gen: ">=3.0.0 <5.0.0"
 
 dev_dependencies:
@@ -37,7 +39,8 @@ dev_dependencies:
   freezed: ^3.2.0
   freezed_annotation: ^3.0.0
   package_config: ^2.2.0
-  riverpod: 3.2.1
+  riverpod: #3.2.1
+    path: ../riverpod
   test: ^1.21.0
 
 
